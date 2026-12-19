@@ -1,5 +1,6 @@
 # Erasmus Semester – OTH Regensburg
 
+Associated repo: [AGKI Project](https://github.com/Dinisoliv/AGKI_Connect4_DAO_ACS)
 ---
 
 ## 📡 DITS – IoT Security
